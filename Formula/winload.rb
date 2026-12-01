@@ -2,21 +2,21 @@ class Winload < Formula
   desc "Network Load Monitor - nload-like TUI tool for Windows/Linux/macOS"
   homepage "https://github.com/VincentZyuApps/winload"
   license "MIT"
-  version "0.2.3-rc.1"
+  version "0.2.3"
 
   # Dynamic URL generation per platform
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/VincentZyuApps/winload/releases/download/v0.2.3-rc.1/winload-macos-x86_64-v0.2.3-rc.1"
-    sha256 "244153277a8849547cffbabe3bbfae574ad18986c7f172ef83fd1b069beae047"
+    url "https://github.com/VincentZyuApps/winload/releases/download/v0.2.3/winload-macos-x86_64-v0.2.3"
+    sha256 "f2776bc73abc3bc9a32bce0fef5d92233a0201e327627ee3044a0bff33036587"
   elsif OS.mac?
-    url "https://github.com/VincentZyuApps/winload/releases/download/v0.2.3-rc.1/winload-macos-aarch64-v0.2.3-rc.1"
-    sha256 "e9bc54e469190ac1ddca7194b73ace9b580f72dd49bdca81900cf0f535251bbf"
+    url "https://github.com/VincentZyuApps/winload/releases/download/v0.2.3/winload-macos-aarch64-v0.2.3"
+    sha256 "c617cbb35972bab9d2ee66917b6eac2a6eb567ebf455cad7f878b0ff1d1fd16e"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/VincentZyuApps/winload/releases/download/v0.2.3-rc.1/winload-linux-x86_64-v0.2.3-rc.1"
-    sha256 "32ca5e92fd2ddbb671aab3ddad9ff5956bcff7ba13a331a5c095643803112eab"
+    url "https://github.com/VincentZyuApps/winload/releases/download/v0.2.3/winload-linux-x86_64-v0.2.3"
+    sha256 "469873fd1bbd93671ba2a45ae57793dda41b80db77f968abf64adc5c066e4a7c"
   elsif OS.linux?
-    url "https://github.com/VincentZyuApps/winload/releases/download/v0.2.3-rc.1/winload-linux-aarch64-v0.2.3-rc.1"
-    sha256 "54827b62067e28361e59f8faca6908b2194189531a23c47b452ce1e4efb6f3a5"
+    url "https://github.com/VincentZyuApps/winload/releases/download/v0.2.3/winload-linux-aarch64-v0.2.3"
+    sha256 "e9319a699b67795c22e22306fdaf75ce51507563506193061d497aab6d936d37"
   end
 
   def install
